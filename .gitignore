@@ -1,0 +1,34 @@
+# ── Données ───────────────────────────────────────────────────
+# Fichiers CSV bruts World Rowing (volumineux, non versionnés)
+DATA/
+
+# ── Environnements virtuels Python ────────────────────────────
+env/
+.env/
+.venv/
+venv/
+ENV/
+
+# ── Caches Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Streamlit ─────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Éditeurs / OS ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
