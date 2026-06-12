@@ -8,6 +8,7 @@ env/
 .venv/
 venv/
 ENV/
+.streamlit
 
 # ── Caches Python ─────────────────────────────────────────────
 __pycache__/
