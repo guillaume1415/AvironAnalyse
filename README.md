@@ -35,7 +35,7 @@ Bascule **Mode clair / sombre** disponible dans le panneau latéral gauche.
 cd AvironAnalyse
 
 # 2. Créer un environnement virtuel (recommandé)
-python3 -m venv .venv
+python -m venv .venv
 source .venv/bin/activate      # Linux / macOS
 # .venv\Scripts\activate       # Windows
 
